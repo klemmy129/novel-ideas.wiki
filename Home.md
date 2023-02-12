@@ -11,7 +11,7 @@ This application is Rest backend for managing data and information about a novel
 This is also a Java Spring Boot demonstrator for a Rest application.
 
 I have also created a second Java Spring Boot demonstrator [novel-ghostwriter](https://github.com/klemmy129/novel-ghostwriter), 
-this is used to show how to a http client communicates with novel-idears and AMPQ events. 
+this is used to show how to a http client communicates with novel-ideas and AMQP events. 
 
 The frontend Demo to this application is [novel-ideas-iu](https://github.com/klemmy129/novel-ideas-ui) an Angular 15 application.
 
