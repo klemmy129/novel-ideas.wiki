@@ -1,4 +1,4 @@
-Welcome to the novel-ideas wiki!
+# Welcome to the novel-ideas wiki!
 # novel-ideas
 
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/klemmy129/novel-ideas?display_name=tag&sort=semver)
@@ -13,7 +13,7 @@ This is also a Java Spring Boot demonstrator for a Rest application.
 I have also created a second Java Spring Boot demonstrator [novel-ghostwriter](https://github.com/klemmy129/novel-ghostwriter), 
 this is used to show how to a http client communicates with novel-idears and AMPQ events. 
 
-The frontend Demo to this application is [novel-ideas-iu](https://github.com/klemmy129/novel-ideas-ui) an Angular 14 application.
+The frontend Demo to this application is [novel-ideas-iu](https://github.com/klemmy129/novel-ideas-ui) an Angular 15 application.
 
 ## Table of Contents
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
