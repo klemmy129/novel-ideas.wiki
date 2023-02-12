@@ -84,7 +84,7 @@ Note: All sample paths in this project are using Linux base.
 - AssertJ
 - Spring Docs
 - Lombok
-- [Certificates](CERTS.md)
+- [Certificates](Certificate---Howto)
 
 ## Building
 
